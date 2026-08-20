@@ -12,8 +12,15 @@ from gex_gravity.vwap import VWAP
 from gex_gravity.stops import StopManager, StopResult
 from gex_gravity.strategy import GEXGravityStrategy
 from gex_gravity.backtest import BacktestEngine, BacktestResult
+from gex_gravity.data_collector import (
+    YFinanceCollector,
+    TradierCollector,
+    GreeksCalculator,
+    DailySnapshotManager,
+    collect_daily_snapshot,
+)
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "GEXProfile",
@@ -26,4 +33,9 @@ __all__ = [
     "GEXGravityStrategy",
     "BacktestEngine",
     "BacktestResult",
+    "YFinanceCollector",
+    "TradierCollector",
+    "GreeksCalculator",
+    "DailySnapshotManager",
+    "collect_daily_snapshot",
 ]
