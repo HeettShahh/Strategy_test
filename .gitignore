@@ -1,7 +1,15 @@
 __pycache__/
 *.pyc
+
 *.egg-info/
 *.egg
 dist/
 build/
 .pytest_cache/
+
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.eggs/
